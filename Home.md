@@ -1,1 +1,1 @@
-Welcome to the hello-wordl wiki!
+Welcome to the hello-world wiki!
